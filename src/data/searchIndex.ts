@@ -19,8 +19,43 @@ export const publicSearchIndex: SearchEntry[] = [
   {
     path: '/products',
     text: {
-      en: { title: 'Products', description: 'SAFDAŞ, Vora, Tamuso, Nocta, MyTrabzon, Valoria and KBS Prime.' },
-      tr: { title: 'Ürünler', description: 'SAFDAŞ, Vora, Tamuso, Nocta, MyTrabzon, Valoria ve KBS Prime.' },
+      en: { title: 'Products', description: 'Sigo, SAFDAŞ, Vora, Tamuso, Nocta, MyTrabzon, Valoria and KBS Prime.' },
+      tr: { title: 'Ürünler', description: 'Sigo, SAFDAŞ, Vora, Tamuso, Nocta, MyTrabzon, Valoria ve KBS Prime.' },
+    },
+  },
+  {
+    path: '/sigo',
+    text: {
+      en: { title: 'Sigo', description: 'Privacy-first social discovery app for meeting people nearby, by LitxTech.' },
+      tr: { title: 'Sigo', description: 'LitxTech ürünü Sigo: gizlilik öncelikli, yakındaki kişilerle tanışma uygulaması.' },
+    },
+  },
+  {
+    path: '/sigo/privacy',
+    text: {
+      en: { title: 'Sigo Privacy Policy', description: 'How Sigo collects, uses and protects personal data and location information.' },
+      tr: { title: 'Sigo Gizlilik Politikası', description: 'Sigo kişisel verileri ve konum bilgilerini nasıl toplar, kullanır ve korur?' },
+    },
+  },
+  {
+    path: '/sigo/terms',
+    text: {
+      en: { title: 'Sigo Terms of Service', description: 'Rules for using Sigo, the 18+ community and acceptable conduct.' },
+      tr: { title: 'Sigo Kullanım Şartları', description: 'Sigo kullanım kuralları, 18+ topluluk ve kabul edilebilir davranışlar.' },
+    },
+  },
+  {
+    path: '/sigo/child-safety',
+    text: {
+      en: { title: 'Sigo Child Safety', description: 'Sigo child safety standards, reporting and enforcement.' },
+      tr: { title: 'Sigo Çocuk Güvenliği', description: 'Sigo çocuk güvenliği standartları, bildirim ve uygulama süreçleri.' },
+    },
+  },
+  {
+    path: '/sigo/delete-account',
+    text: {
+      en: { title: 'Sigo Account Deletion', description: 'How to delete your Sigo account and request data removal.' },
+      tr: { title: 'Sigo Hesap Silme', description: 'Sigo hesabınızı nasıl siler ve veri kaldırma talebinde bulunursunuz?' },
     },
   },
   {

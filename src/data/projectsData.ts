@@ -20,6 +20,31 @@ export type ProjectEntry = {
 
 export const projectsData: ProjectEntry[] = [
   {
+    slug: 'sigo',
+    internalPath: '/sigo',
+    image: '/assets/projects/sigo.svg',
+    text: {
+      en: {
+        title: 'Sigo',
+        summary: 'A privacy-first social discovery app for meeting people nearby.',
+        description:
+          'Sigo helps adults discover people around them with approximate distance, optional location sharing and clear privacy controls. Profiles stay verified, location is only shared when you choose, and reporting, blocking and moderation tools keep the community safe.',
+        imageAlt: 'Sigo nearby map with profile cards, distance labels and privacy controls',
+        tags: ['Social discovery', 'Nearby', 'Privacy'],
+        ctaLabel: 'Product page',
+      },
+      tr: {
+        title: 'Sigo',
+        summary: 'Yakındaki insanlarla tanışmak için gizlilik öncelikli sosyal keşif uygulaması.',
+        description:
+          'Sigo, yetişkinlerin yakınlarındaki insanları yaklaşık mesafe, isteğe bağlı konum paylaşımı ve net gizlilik kontrolleriyle keşfetmesini sağlar. Profiller doğrulanır, konum yalnızca siz seçtiğinizde paylaşılır; şikâyet, engelleme ve moderasyon araçları topluluğu güvende tutar.',
+        imageAlt: 'Sigo yakındaki kişiler haritası: profil kartları, mesafe etiketleri ve gizlilik kontrolleri',
+        tags: ['Sosyal keşif', 'Yakındaki kişiler', 'Gizlilik'],
+        ctaLabel: 'Tanıtım sayfası',
+      },
+    },
+  },
+  {
     slug: 'valoriahotel',
     internalPath: '/valoria-app',
     image: '/assets/projects/valoria.svg',

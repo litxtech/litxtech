@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Sigo nearby people map with profile cards and privacy controls">
+  <defs>
+    <linearGradient id="s-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050b14"/>
+      <stop offset="0.55" stop-color="#061019"/>
+      <stop offset="1" stop-color="#08131a"/>
+    </linearGradient>
+    <radialGradient id="s-teal" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="s-sky" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="s-panel" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#0d1a24"/>
+      <stop offset="0.6" stop-color="#08121b"/>
+      <stop offset="1" stop-color="#060e15"/>
+    </linearGradient>
+    <linearGradient id="s-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="s-map" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#0c1c27"/>
+      <stop offset="1" stop-color="#08141d"/>
+    </linearGradient>
+    <clipPath id="s-clip"><rect x="446" y="112" width="308" height="526" rx="30"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#s-bg)"/>
+  <ellipse cx="600" cy="120" rx="520" ry="340" fill="url(#s-teal)"/>
+  <ellipse cx="1050" cy="650" rx="420" ry="300" fill="url(#s-sky)"/>
+
+  <g stroke="#ffffff" stroke-opacity="0.03" stroke-width="1">
+    <path d="M0 150H1200M0 300H1200M0 450H1200M0 600H1200"/>
+    <path d="M150 0V750M300 0V750M450 0V750M600 0V750M750 0V750M900 0V750M1050 0V750"/>
+  </g>
+  <g fill="none" stroke="#2dd4bf" stroke-opacity="0.08">
+    <circle cx="600" cy="375" r="250"/>
+    <circle cx="600" cy="375" r="310"/>
+  </g>
+
+  <!-- phone -->
+  <rect x="438" y="104" width="324" height="542" rx="32" fill="#000" opacity="0.55"/>
+  <rect x="446" y="112" width="308" height="526" rx="30" fill="url(#s-panel)" stroke="#ffffff" stroke-opacity="0.12"/>
+
+  <g clip-path="url(#s-clip)">
+    <!-- map area -->
+    <rect x="446" y="112" width="308" height="400" fill="url(#s-map)"/>
+
+    <!-- streets -->
+    <g stroke="#ffffff" stroke-opacity="0.055" stroke-width="5">
+      <path d="M446 208h308M446 292h308M446 376h308M500 112v400M580 112v400M660 112v400M736 112v400"/>
+    </g>
+    <g stroke="#ffffff" stroke-opacity="0.03" stroke-width="2">
+      <path d="M446 250h308M446 334h308M446 418h308M540 112v400M620 112v400M700 112v400"/>
+    </g>
+
+    <!-- park -->
+    <path d="M470 300c22-16 46-14 62 2s18 44 4 60-48 14-66-2-18-44 0-60z" fill="#14b8a6" fill-opacity="0.12" stroke="#2dd4bf" stroke-opacity="0.22"/>
+    <path d="M678 328c18-12 38-8 50 6s10 36-4 48-40 8-52-6-10-36 6-48z" fill="#38bdf8" fill-opacity="0.1" stroke="#38bdf8" stroke-opacity="0.2"/>
+
+    <!-- rough water -->
+    <path d="M446 456c60-24 108 8 160-6s94-34 148-16v78H446z" fill="#0a3b4d" fill-opacity="0.55"/>
+
+    <!-- me marker -->
+    <circle cx="600" cy="300" r="26" fill="#38bdf8" fill-opacity="0.12"/>
+    <circle cx="600" cy="300" r="14" fill="#0ea5e9" fill-opacity="0.25"/>
+    <circle cx="600" cy="300" r="6.5" fill="#38bdf8" stroke="#e0f2fe" stroke-width="2"/>
+
+    <!-- nearby pins -->
+    <g>
+      <circle cx="530" cy="222" r="16" fill="#2dd4bf" fill-opacity="0.18"/>
+      <path d="M530 214c5 0 9 4 9 9 0 6.5-9 15-9 15s-9-8.5-9-15c0-5 4-9 9-9z" fill="#2dd4bf"/>
+      <circle cx="530" cy="223" r="3.2" fill="#062b28"/>
+      <rect x="548" y="213" width="46" height="16" rx="8" fill="#08141d" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="571" y="224.5" fill="#99f6e4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" text-anchor="middle">0.4 km</text>
+    </g>
+    <g>
+      <circle cx="688" cy="248" r="16" fill="#38bdf8" fill-opacity="0.16"/>
+      <path d="M688 240c5 0 9 4 9 9 0 6.5-9 15-9 15s-9-8.5-9-15c0-5 4-9 9-9z" fill="#38bdf8"/>
+      <circle cx="688" cy="249" r="3.2" fill="#071c28"/>
+      <rect x="618" y="239" width="50" height="16" rx="8" fill="#08141d" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="643" y="250.5" fill="#bae6fd" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" text-anchor="middle">1.8 km</text>
+    </g>
+    <g>
+      <circle cx="566" cy="376" r="16" fill="#a78bfa" fill-opacity="0.16"/>
+      <path d="M566 368c5 0 9 4 9 9 0 6.5-9 15-9 15s-9-8.5-9-15c0-5 4-9 9-9z" fill="#a78bfa"/>
+      <circle cx="566" cy="377" r="3.2" fill="#1b1236"/>
+      <rect x="586" y="367" width="46" height="16" rx="8" fill="#08141d" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="609" y="378.5" fill="#ddd6fe" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" text-anchor="middle">3.1 km</text>
+    </g>
+    <g>
+      <circle cx="500" cy="420" r="16" fill="#f472b6" fill-opacity="0.16"/>
+      <path d="M500 412c5 0 9 4 9 9 0 6.5-9 15-9 15s-9-8.5-9-15c0-5 4-9 9-9z" fill="#f472b6"/>
+      <circle cx="500" cy="421" r="3.2" fill="#2b0c1d"/>
+      <rect x="518" y="411" width="46" height="16" rx="8" fill="#08141d" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="541" y="422.5" fill="#fbcfe8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" text-anchor="middle">4.6 km</text>
+    </g>
+
+    <!-- top overlay -->
+    <rect x="446" y="112" width="308" height="70" fill="#050b12" fill-opacity="0.72"/>
+
+    <rect x="466" y="128" width="126" height="14" rx="7" fill="#2dd4bf" fill-opacity="0.14"/>
+    <circle cx="474" cy="135" r="2.6" fill="#2dd4bf"/>
+    <text x="482" y="138" fill="#99f6e4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="6.5" font-weight="600" letter-spacing="1.1">NEARBY</text>
+
+    <rect x="604" y="126" width="130" height="22" rx="11" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="614" y="140.5" fill="#cbd5e1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7.5">Search nearby…</text>
+
+    <text x="466" y="168" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">People around you</text>
+    <text x="466" y="180" fill="#7c8b9b" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7.5">Only people who chose to share appear here</text>
+
+    <!-- privacy pill -->
+    <rect x="204" y="152" width="182" height="46" rx="23" fill="#08141d" stroke="#ffffff" stroke-opacity="0.1"/>
+    <circle cx="228" cy="175" r="9" fill="#2dd4bf" fill-opacity="0.16"/>
+    <path d="M228 169.5c3 0 5.4 2.4 5.4 5.4 0 3.9-5.4 8.1-5.4 8.1s-5.4-4.2-5.4-8.1c0-3 2.4-5.4 5.4-5.4z" fill="none" stroke="#5eead4" stroke-width="1.3"/>
+    <text x="246" y="172" fill="#e2e8f0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="600">Location sharing</text>
+    <text x="246" y="184" fill="#5eead4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7">On · you control it</text>
+
+    <!-- bottom sheet -->
+    <rect x="446" y="468" width="308" height="170" fill="#060e15"/>
+    <rect x="564" y="480" width="72" height="4" rx="2" fill="#ffffff" fill-opacity="0.18"/>
+
+    <text x="466" y="508" fill="#8ea0b3" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" letter-spacing="1.3">SUGGESTED FOR YOU</text>
+    <rect x="662" y="499" width="72" height="15" rx="7.5" fill="#14b8a6" fill-opacity="0.16"/>
+    <text x="698" y="509.5" fill="#5eead4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="6.5" text-anchor="middle">18+ only</text>
+
+    <!-- profile card 1 -->
+    <g>
+      <rect x="462" y="520" width="132" height="100" rx="14" fill="#0b1a25" stroke="#ffffff" stroke-opacity="0.1"/>
+      <circle cx="528" cy="556" r="20" fill="#134e4a"/>
+      <circle cx="528" cy="550" r="7" fill="#5eead4" opacity="0.9"/>
+      <path d="M514 568c2-6 7-9 14-9s12 3 14 9z" fill="#5eead4" opacity="0.55"/>
+      <text x="528" y="590" fill="#f1f5f9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="600" text-anchor="middle">Maya, 26</text>
+      <text x="528" y="601" fill="#7c8b9b" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="6.8" text-anchor="middle">0.4 km away</text>
+      <rect x="500" y="607" width="56" height="8" rx="4" fill="#2dd4bf" fill-opacity="0.22"/>
+    </g>
+
+    <!-- profile card 2 -->
+    <g>
+      <rect x="606" y="520" width="132" height="100" rx="14" fill="#0b1a25" stroke="#ffffff" stroke-opacity="0.1"/>
+      <circle cx="672" cy="556" r="20" fill="#0c3a52"/>
+      <circle cx="672" cy="550" r="7" fill="#7dd3fc" opacity="0.9"/>
+      <path d="M658 568c2-6 7-9 14-9s12 3 14 9z" fill="#7dd3fc" opacity="0.55"/>
+      <text x="672" y="590" fill="#f1f5f9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="600" text-anchor="middle">Deniz, 31</text>
+      <text x="672" y="601" fill="#7c8b9b" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="6.8" text-anchor="middle">1.8 km away</text>
+      <rect x="644" y="607" width="56" height="8" rx="4" fill="#38bdf8" fill-opacity="0.22"/>
+    </g>
+
+    <!-- tab bar -->
+    <rect x="446" y="620" width="308" height="18" fill="#060e15"/>
+    <circle cx="520" cy="628" r="3" fill="#2dd4bf"/>
+    <circle cx="600" cy="628" r="3" fill="#ffffff" opacity="0.22"/>
+    <circle cx="680" cy="628" r="3" fill="#ffffff" opacity="0.22"/>
+  </g>
+
+  <!-- left card: privacy -->
+  <g>
+    <rect x="96" y="448" width="212" height="132" rx="18" fill="#08141d" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="116" y="476" fill="#7c8b9b" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" letter-spacing="1.4">PRIVACY FIRST</text>
+    <text x="116" y="503" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Your location,</text>
+    <text x="116" y="522" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">your choice</text>
+    <text x="116" y="544" fill="#8ea0b3" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7.6">Approximate distance only.</text>
+    <text x="116" y="556" fill="#8ea0b3" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7.6">Turn sharing off anytime.</text>
+  </g>
+
+  <!-- right card: distance -->
+  <g>
+    <rect x="892" y="150" width="212" height="112" rx="18" fill="#08141d" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="912" y="178" fill="#7c8b9b" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" letter-spacing="1.4">DISCOVERY RADIUS</text>
+    <text x="912" y="210" fill="#5eead4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">25 km</text>
+    <rect x="912" y="224" width="172" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.1"/>
+    <rect x="912" y="224" width="112" height="5" rx="2.5" fill="url(#s-accent)"/>
+    <circle cx="1024" cy="226.5" r="6" fill="#2dd4bf" stroke="#062b28" stroke-width="2"/>
+  </g>
+
+  <!-- right card: safety -->
+  <g>
+    <rect x="892" y="286" width="212" height="126" rx="18" fill="#08141d" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="912" y="314" fill="#7c8b9b" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="7" letter-spacing="1.4">SAFETY</text>
+    <g>
+      <circle cx="922" cy="338" r="9" fill="#2dd4bf" fill-opacity="0.14"/>
+      <path d="M918.5 337.5l2.5 2.5 4.5-5" fill="none" stroke="#5eead4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="940" y="341.5" fill="#dbe7ef" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8">Verified profiles</text>
+    </g>
+    <g>
+      <circle cx="922" cy="362" r="9" fill="#2dd4bf" fill-opacity="0.14"/>
+      <path d="M918.5 361.5l2.5 2.5 4.5-5" fill="none" stroke="#5eead4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="940" y="365.5" fill="#dbe7ef" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8">Block &amp; report</text>
+    </g>
+    <g>
+      <circle cx="922" cy="386" r="9" fill="#2dd4bf" fill-opacity="0.14"/>
+      <path d="M918.5 385.5l2.5 2.5 4.5-5" fill="none" stroke="#5eead4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="940" y="389.5" fill="#dbe7ef" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8">18+ community</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="892" y="596" width="212" height="40" rx="20" fill="#08141d" stroke="#ffffff" stroke-opacity="0.1"/>
+    <circle cx="914" cy="616" r="4" fill="#2dd4bf"/>
+    <text x="926" y="620" fill="#cbe7e3" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9">Sigo · by LitxTech</text>
+  </g>
+</svg>

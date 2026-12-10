@@ -30,6 +30,14 @@ type Product = {
 
 const knownProducts: Product[] = [
   {
+    slug: 'sigo',
+    internalPath: '/sigo',
+    text: {
+      en: { name: 'Sigo', tagline: 'Privacy-first social discovery with nearby people and optional location sharing.', category: 'Social' },
+      tr: { name: 'Sigo', tagline: 'Yakındaki kişiler ve isteğe bağlı konum paylaşımıyla gizlilik öncelikli sosyal keşif.', category: 'Sosyal' },
+    },
+  },
+  {
     slug: 'safdas',
     internalPath: '/safdas',
     text: {

@@ -180,6 +180,11 @@ const EN_PAGES = {
       'LitxTech projects: hotel software, social platforms, mobile applications and city products. Explore the work and the solutions behind it.',
     h1: 'Selected work from our portfolio',
   },
+  '/projeler/sigo': {
+    title: 'Sigo | LitxTech Projects',
+    description: 'A privacy-first social discovery app for meeting people nearby, with optional location sharing and safety tools.',
+    h1: 'Sigo',
+  },
   '/projeler/valoriahotel': {
     title: 'Valoria Hotel | LitxTech Projects',
     description: 'A mobile guest experience focused on communication for hotels and hospitality businesses.',
@@ -218,7 +223,7 @@ const EN_PAGES = {
   '/products': {
     title: 'Digital Products & Software Platforms | LitxTech',
     description:
-      'LitxTech digital products and software platforms: SAFDAŞ, Vora, Tamuso, Nocta, MyTrabzon, Valoria and KBS Prime.',
+      'LitxTech digital products and software platforms: Sigo, SAFDAŞ, Vora, Tamuso, Nocta, MyTrabzon, Valoria and KBS Prime.',
     h1: 'Software we have actually shipped.',
   },
   '/contact': {
@@ -431,7 +436,7 @@ const HUBS = [
     schema: 'CollectionPage',
     changefreq: 'weekly',
     priority: '0.9',
-    outbound: ['/projeler/valoriahotel', '/projeler/vora', '/projeler/safdas', '/projeler/tamuso', '/cozumler', '/contact'],
+    outbound: ['/projeler/sigo', '/projeler/valoriahotel', '/projeler/vora', '/projeler/safdas', '/projeler/tamuso', '/cozumler', '/contact'],
   }),
   page({
     path: '/products',
@@ -601,6 +606,7 @@ const SOLUTIONS = [
 )
 
 const PROJECTS = [
+  ['sigo', 'Sigo | LitxTech Projeler', 'Yakındaki kişilerle tanışmak için gizlilik öncelikli sosyal keşif uygulaması.', 'Sigo'],
   ['valoriahotel', 'Valoria Hotel | LitxTech Projeler', 'Otel ve konaklama işletmeleri için mobil deneyim ve iletişim odağı.', 'Valoria Hotel'],
   ['sosyal-platform', 'KBS Prime | LitxTech Projeler', 'Canlı kart ve topluluk odaklı sosyal platform deneyimi.', 'KBS Prime'],
   ['dating-app', 'Dating App | LitxTech Projeler', 'Arkadaşlık ve eşleşme senaryoları için geliştirilen ürün örneği.', 'Dating App'],
