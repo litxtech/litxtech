@@ -8,6 +8,14 @@ export function SigoAppChildSafety() {
       description="Sigo's 18+ policy, zero-tolerance approach to child sexual abuse and exploitation, age safeguards, reporting and blocking tools, enforcement, and cooperation with authorities."
       path="/sigo/child-safety"
     >
+      <div className="rounded-xl border-l-4 border-indigo-600 bg-gray-50 p-5">
+        <p className="text-base font-semibold leading-relaxed text-gray-900">
+          Zero tolerance. Any account involved in child sexual abuse or exploitation will be permanently closed. Where required by law or
+          necessary to protect a child, we will report the matter to law enforcement, NCMEC, and other relevant authorities. This policy applies
+          without exception.
+        </p>
+      </div>
+
       <SigoSection title="1. Our commitment">
         <p>
           Sigo is an adults-only service. Protecting children from harm is a fundamental requirement of how we operate, not an afterthought.
@@ -72,6 +80,10 @@ export function SigoAppChildSafety() {
           Child safety reports are prioritized. We may review the reported account, associated content, and relevant metadata to assess the risk and
           take appropriate action. Depending on the circumstances, we may remove content, restrict features, suspend the account, permanently
           terminate the account, preserve evidence, and report to law enforcement, NCMEC, or other child protection authorities.
+        </p>
+        <p className="font-semibold text-gray-900">
+          Accounts and content involved in child sexual abuse or exploitation will be permanently removed, and we will send reports to the
+          competent authorities whenever the law requires it.
         </p>
         <p>
           We maintain records of child safety reports and enforcement actions as required by applicable law and to support the safety of our
