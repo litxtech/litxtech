@@ -65,6 +65,11 @@ import { TamusoAppTerms } from './pages/TamusoAppTerms'
 import { TamusoAppSupport } from './pages/TamusoAppSupport'
 import { TamusoAppAccountDeletion } from './pages/TamusoAppAccountDeletion'
 import { TamusoAppChildSafety } from './pages/TamusoAppChildSafety'
+import { SigoAppLanding } from './pages/SigoAppLanding'
+import { SigoAppPrivacy } from './pages/SigoAppPrivacy'
+import { SigoAppTerms } from './pages/SigoAppTerms'
+import { SigoAppChildSafety } from './pages/SigoAppChildSafety'
+import { SigoAppAccountDeletion } from './pages/SigoAppAccountDeletion'
 import { BlogManagement } from './pages/BlogManagement'
 import { AdminLogin } from './pages/AdminLogin'
 import { SuccessPage } from './pages/SuccessPage'
@@ -235,6 +240,14 @@ function App() {
           <Route path="/tamuso/destek" element={<TamusoAppSupport />} />
           <Route path="/tamuso/hesap-silme" element={<TamusoAppAccountDeletion />} />
           <Route path="/tamuso/child-safety" element={<TamusoAppChildSafety />} />
+          <Route path="/sigo" element={<SigoAppLanding />} />
+          <Route path="/sigo/privacy" element={<SigoAppPrivacy />} />
+          <Route path="/sigo/terms" element={<SigoAppTerms />} />
+          <Route path="/sigo/child-safety" element={<SigoAppChildSafety />} />
+          <Route path="/sigo/delete-account" element={<SigoAppAccountDeletion />} />
+          <Route path="/sigo/gizlilik" element={<Navigate to="/sigo/privacy" replace />} />
+          <Route path="/sigo/kullanim-sartlari" element={<Navigate to="/sigo/terms" replace />} />
+          <Route path="/sigo/hesap-silme" element={<Navigate to="/sigo/delete-account" replace />} />
           <Route path="/admin/blog" element={<BlogManagement />} />
           <Route path="/admin/login" element={<AdminLogin />} />
           <Route path="/success" element={<SuccessPage />} />
