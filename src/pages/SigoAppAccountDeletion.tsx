@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { SigoPolicyPage, SigoSection } from './SigoPolicyPage'
 
 export function SigoAppAccountDeletion() {
@@ -106,9 +107,9 @@ export function SigoAppAccountDeletion() {
         </p>
         <p>
           Our{' '}
-          <a className="font-medium text-indigo-600 hover:text-indigo-700" href="/sigo/privacy">
+          <Link className="font-medium text-indigo-600 hover:text-indigo-700" to="/sigo/privacy">
             Privacy Policy
-          </a>{' '}
+          </Link>{' '}
           provides more information about how we handle personal data.
         </p>
       </SigoSection>
