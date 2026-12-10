@@ -59,6 +59,10 @@ const BUILTIN_REDIRECTS = [
   { source: '/solutions/construction', destination: '/cozumler/ozel-yazilim', status_code: 301, enabled: true },
   { source: '/solutions/pharma', destination: '/cozumler/ozel-yazilim', status_code: 301, enabled: true },
   { source: '/nocta/sozlesme', destination: '/nocta/kullanim-sartlari', status_code: 301, enabled: true },
+  { source: '/sigo/gizlilik', destination: '/sigo/privacy', status_code: 301, enabled: true },
+  { source: '/sigo/kullanim-sartlari', destination: '/sigo/terms', status_code: 301, enabled: true },
+  { source: '/sigo/sozlesme', destination: '/sigo/terms', status_code: 301, enabled: true },
+  { source: '/sigo/hesap-silme', destination: '/sigo/delete-account', status_code: 301, enabled: true },
   { source: '/tamuso/sozlesme', destination: '/tamuso/kullanim-sartlari', status_code: 301, enabled: true },
   { source: '/products/vora', destination: '/vora', status_code: 301, enabled: true },
   { source: '/products/safdas', destination: '/safdas', status_code: 301, enabled: true },
@@ -646,6 +650,11 @@ const APP_PAGES = [
   ['/nocta/destek', 'Nocta Destek | LitxTech', 'Nocta uygulaması için destek ve talep bilgileri.', 'WebPage', ['/nocta', '/destek']],
   ['/nocta/hesap-silme', 'Nocta Hesap Silme | LitxTech', 'Nocta hesabınızı uygulama içinden veya e-posta ile nasıl silebileceğiniz.', 'WebPage', ['/nocta']],
   ['/nocta/child-safety', 'Nocta – Çocuk Koruma Politikası | LitxTech', 'Nocta çocuk koruma politikası: kullanıcı güvenliği, sıfır tolerans ve yaptırımlar.', 'WebPage', ['/nocta']],
+  ['/sigo', 'Sigo | Nearby Social Discovery by LitxTech', 'Sigo is an adults-only social discovery app with nearby people, private messaging, translation, location sharing, and live video calls.', 'SoftwareApplication', ['/sigo/privacy', '/sigo/terms', '/sigo/child-safety', '/sigo/delete-account']],
+  ['/sigo/privacy', 'Sigo Privacy Policy | LitxTech', 'How Sigo collects, uses, shares, and protects personal data, including location privacy, messaging, video calls, retention, and your rights.', 'WebPage', ['/sigo', '/sigo/terms', '/sigo/child-safety', '/sigo/delete-account']],
+  ['/sigo/terms', 'Sigo Terms of Service | LitxTech', 'The binding terms for Sigo, including 18+ eligibility, acceptable use, messaging and calls, location features, coins, moderation, and liability.', 'WebPage', ['/sigo', '/sigo/privacy', '/sigo/child-safety', '/sigo/delete-account']],
+  ['/sigo/child-safety', 'Sigo Child Safety Policy | LitxTech', 'Sigo child safety standards: 18+ only, zero tolerance for child sexual abuse and exploitation, reporting, blocking, enforcement, and cooperation with authorities.', 'WebPage', ['/sigo', '/sigo/terms', '/sigo/privacy']],
+  ['/sigo/delete-account', 'Sigo Account Deletion | LitxTech', 'How to request deletion of your Sigo account and personal data, what is deleted or retained, processing times, and important warnings.', 'WebPage', ['/sigo', '/sigo/privacy']],
 ].map(([path, title, description, schema, outbound]) =>
   page({
     path,
